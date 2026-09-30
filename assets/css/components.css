@@ -168,29 +168,6 @@
   align-items: center;
 }
 
-.hero-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.4rem 0.9rem;
-  background: var(--color-surface-strong);
-  border: 1px solid var(--color-border-strong);
-  border-radius: 999px;
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: var(--color-text-muted);
-  margin-bottom: 1.5rem;
-}
-
-.hero-eyebrow .status-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #4ade80;
-  box-shadow: 0 0 10px #4ade80;
-  animation: pulse 2s ease-in-out infinite;
-}
-
 .hero h1 {
   font-size: var(--fs-hero);
   margin-bottom: 1.25rem;
@@ -243,6 +220,11 @@
   color: var(--color-text-muted);
   max-width: 46ch;
   margin-bottom: 2rem;
+}
+
+.social-icons.hero-socials {
+  justify-content: flex-start;
+  margin: -0.5rem 0 1.75rem;
 }
 
 .hero-actions {
