@@ -23,10 +23,7 @@
   const navToggle = nav?.querySelector('.nav-toggle');
   const navLinks = nav?.querySelectorAll('.nav-links a');
   const sections = document.querySelectorAll('main section[id]');
-  const appStoreButton = document.querySelector('.app-store-coming-soon');
-  const appStoreToast = document.querySelector('.app-store-toast');
   const typewriterText = document.querySelector('[data-typewriter]');
-  let appStoreToastTimer;
 
   /* ── Hero typewriter ────────────────────────────────── */
   if (typewriterText && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -67,14 +64,6 @@
 
     window.setTimeout(updateTypewriter, wordPause);
   }
-
-  appStoreButton?.addEventListener('click', () => {
-    appStoreToast?.classList.add('is-visible');
-    window.clearTimeout(appStoreToastTimer);
-    appStoreToastTimer = window.setTimeout(() => {
-      appStoreToast?.classList.remove('is-visible');
-    }, 3000);
-  });
 
   /* ── 1. Reveal on scroll ─────────────────────────────── */
   const revealTargets = document.querySelectorAll('.reveal, .reveal-stagger');
